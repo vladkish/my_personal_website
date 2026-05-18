@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="uk">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Катя — Учёба в Польше</title>
+  <title>VELORA SHOP</title>
 
   <style>
 
@@ -12,138 +12,170 @@
       margin:0;
       padding:0;
       box-sizing:border-box;
+      font-family:Arial,sans-serif;
     }
 
     body{
-      font-family:Arial, sans-serif;
-      background:linear-gradient(135deg,#2f5e2f,#d6c92a);
+      background:#f4f4f4;
+      color:#222;
+    }
+
+    header{
+      background:black;
       color:white;
-      min-height:100vh;
-    }
-
-    .container{
-      width:90%;
-      max-width:900px;
-      margin:auto;
-      padding:40px 20px;
-    }
-
-    h1{
-      font-size:60px;
+      padding:25px;
       text-align:center;
-      color:#fff44f;
-      font-weight:900;
-      margin-bottom:30px;
     }
 
-    .box{
-      background:rgba(255,255,255,0.12);
-      padding:30px;
-      border-radius:20px;
-      margin-top:25px;
-      backdrop-filter:blur(5px);
-      animation:show 1s ease;
+    header h1{
+      font-size:45px;
+      letter-spacing:3px;
+    }
+
+    nav{
+      margin-top:20px;
+      display:flex;
+      justify-content:center;
+      gap:20px;
+      flex-wrap:wrap;
+    }
+
+    nav a{
+      text-decoration:none;
+      color:white;
+      font-weight:bold;
+      padding:12px 20px;
+      border:2px solid white;
+      border-radius:10px;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      background:white;
+      color:black;
+    }
+
+    section{
+      padding:50px 20px;
+      max-width:1100px;
+      margin:auto;
     }
 
     h2{
-      color:#fff44f;
-      font-size:34px;
-      margin-bottom:15px;
+      text-align:center;
+      margin-bottom:30px;
+      font-size:38px;
     }
 
-    p{
+    .about{
+      background:white;
+      padding:30px;
+      border-radius:20px;
+      line-height:1.8;
+      font-size:20px;
+      box-shadow:0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .products{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:white;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 0 10px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    .card img{
+      width:100%;
+      height:320px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:20px;
+    }
+
+    .card-content h3{
+      margin-bottom:10px;
+    }
+
+    .price{
       font-size:22px;
-      line-height:1.7;
       font-weight:bold;
+      color:green;
+    }
+
+    .contacts{
+      background:white;
+      padding:30px;
+      border-radius:20px;
+      font-size:22px;
+      line-height:2;
+      box-shadow:0 0 10px rgba(0,0,0,0.1);
+    }
+
+    form{
+      background:white;
+      padding:30px;
+      border-radius:20px;
+      display:flex;
+      flex-direction:column;
+      gap:20px;
+      box-shadow:0 0 10px rgba(0,0,0,0.1);
+    }
+
+    input{
+      padding:15px;
+      border:1px solid #ccc;
+      border-radius:10px;
+      font-size:18px;
     }
 
     button{
-      margin-top:20px;
-      padding:15px 25px;
+      padding:15px;
       border:none;
-      border-radius:15px;
-      background:#fff44f;
-      color:#234223;
+      background:black;
+      color:white;
       font-size:18px;
-      font-weight:bold;
+      border-radius:10px;
       cursor:pointer;
       transition:0.3s;
-      width:100%;
-      max-width:260px;
     }
 
     button:hover{
-      transform:scale(1.03);
+      background:#333;
     }
 
-    #more{
-      display:none;
-      margin-top:20px;
+    footer{
+      background:black;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
     }
 
-    @keyframes show{
-      from{
-        opacity:0;
-        transform:translateY(30px);
-      }
+    @media(max-width:700px){
 
-      to{
-        opacity:1;
-        transform:translateY(0);
-      }
-    }
-
-    /* Планшеты */
-    @media (max-width: 900px){
-
-      h1{
-        font-size:48px;
+      header h1{
+        font-size:32px;
       }
 
       h2{
-        font-size:28px;
+        font-size:30px;
       }
 
-      p{
-        font-size:20px;
-      }
-
-      .box{
-        padding:25px;
-      }
-
-    }
-
-    /* Телефоны */
-    @media (max-width: 600px){
-
-      .container{
-        width:95%;
-        padding:25px 10px;
-      }
-
-      h1{
-        font-size:38px;
-      }
-
-      h2{
-        font-size:24px;
-      }
-
-      p{
-        font-size:17px;
-        line-height:1.6;
-      }
-
-      .box{
-        padding:20px;
-        border-radius:16px;
-      }
-
-      button{
-        font-size:16px;
-        padding:14px 18px;
-        max-width:100%;
+      .about,
+      .contacts{
+        font-size:18px;
       }
 
     }
@@ -152,70 +184,128 @@
 </head>
 <body>
 
-  <div class="container">
+  <header>
 
-    <h1>Катя 🇵🇱</h1>
+    <h1>VELORA SHOP</h1>
 
-    <div class="box">
+    <nav>
+      <a href="#about">Про нас</a>
+      <a href="#products">Асортимент</a>
+      <a href="#contacts">Контакти</a>
+      <a href="#order">Замовити</a>
+    </nav>
+
+  </header>
+
+  <section id="about">
+
+    <h2>Про нас</h2>
+
+    <div class="about">
+
       <p>
-        Кате 17 лет. После школы она хочет поступить
-        в университет в Польше и начать новую жизнь
-        в другой стране.
+        Наш магазин пропонує сучасний одяг у стилі casual,
+        oversize та streetwear.
       </p>
+
+      <br>
+
+      <p>
+        У нас можна знайти худі, куртки, футболки,
+        джинси та аксесуари від популярних брендів:
+        Zara, H&M, Pull&Bear, Bershka та інших.
+      </p>
+
+      <br>
+
+      <p>
+        Ми слідкуємо за новими трендами та додаємо
+        стильний одяг для щоденного використання.
+      </p>
+
     </div>
 
-    <div class="box">
+  </section>
 
-      <h2>Варшава</h2>
+  <section id="products">
 
-      <p>
-        Варшава — столица Польши и один из самых
-        популярных городов для студентов.
-        В городе много университетов, кафе,
-        парков и современных районов.
-      </p>
+    <h2>Асортимент</h2>
 
-      <p>
-        Здесь есть метро, трамваи и автобусы,
-        поэтому по городу удобно передвигаться.
-        Многие студенты выбирают Варшаву из-за
-        хорошего образования и возможностей
-        для будущей работы.
-      </p>
+    <div class="products">
 
-      <button onclick="showText()">
-        Узнать больше
-      </button>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=900" alt="">
+        <div class="card-content">
+          <h3>Футболка Zara</h3>
+          <p class="price">799 ₴</p>
+        </div>
+      </div>
 
-      <div id="more">
-        <p>
-          В Варшаве можно встретить людей
-          из разных стран. В городе много
-          торговых центров, музеев и мест
-          для прогулок. Зимой здесь прохладно,
-          а летом довольно тепло.
-        </p>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=900" alt="">
+        <div class="card-content">
+          <h3>Куртка Zara</h3>
+          <p class="price">2499 ₴</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80&w=900" alt="">
+        <div class="card-content">
+          <h3>Oversize худі</h3>
+          <p class="price">1599 ₴</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=900" alt="">
+        <div class="card-content">
+          <h3>Джинси Zara</h3>
+          <p class="price">1899 ₴</p>
+        </div>
       </div>
 
     </div>
 
-  </div>
+  </section>
 
-  <script>
+  <section id="contacts">
 
-    function showText(){
+    <h2>Контакти</h2>
 
-      const more = document.getElementById("more");
+    <div class="contacts">
 
-      if(more.style.display === "block"){
-        more.style.display = "none";
-      } else {
-        more.style.display = "block";
-      }
+      <p>📞 Гаряча лінія: +38 (067) 456 23 11</p>
+      <p>📞 Підтримка клієнтів: +38 (095) 771 88 42</p>
+      <p>📞 Доставка: +38 (063) 992 10 54</p>
 
-    }
+    </div>
 
-  </script>
+  </section>
+
+  <section id="order">
+
+    <h2>Замовити</h2>
+
+    <form>
+
+      <input type="email" placeholder="Введіть вашу пошту">
+
+      <input type="tel" placeholder="Введіть номер телефону">
+
+      <input type="text" placeholder="Введіть адресу доставки">
+
+      <button type="submit">
+        Оформити замовлення
+      </button>
+
+    </form>
+
+  </section>
+
+  <footer>
+    © 2026 VELORA SHOP
+  </footer>
 
 </body>
 </html>
